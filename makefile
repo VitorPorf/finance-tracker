@@ -42,23 +42,23 @@ docker-run:
 
 # Docker Compose - Stack completa (API + PostgreSQL)
 compose-up:
-	docker-compose -f infra/docker-compose.yml up -d
+	docker compose -f infra/docker-compose.yml up -d
 
 compose-down:
-	docker-compose -f infra/docker-compose.yml down
+	docker compose -f infra/docker-compose.yml down
 
 compose-down-v:
-	docker-compose -f infra/docker-compose.yml down -v
+	docker compose -f infra/docker-compose.yml down -v
 
 compose-logs:
-	docker-compose -f infra/docker-compose.yml logs -f
+	docker compose -f infra/docker-compose.yml logs -f
 
 compose-restart:
-	docker-compose -f infra/docker-compose.yml restart
+	docker compose -f infra/docker-compose.yml restart
 
 # Docker Compose - Modo desenvolvimento (apenas PostgreSQL)
 compose-dev:
-	docker-compose -f infra/docker-compose.dev.yml up -d
+	docker compose -f infra/docker-compose.dev.yml up -d
 
 compose-dev-down:
-	docker-compose -f infra/docker-compose.dev.yml down
+	docker compose -f infra/docker-compose.dev.yml down

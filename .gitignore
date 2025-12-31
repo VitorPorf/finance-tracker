@@ -1,1 +1,3 @@
 ec2-key-pair-hello-world.pem
+.env
+key-aws-ec2.pem
